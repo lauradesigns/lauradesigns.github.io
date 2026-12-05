@@ -1,0 +1,279 @@
+
+/* GENERAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f7f1;
+    color: #344239;
+    min-height: 100vh;
+}
+
+
+/* NAVIGATION */
+
+header {
+    width: 100%;
+}
+
+.navbar {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 25px 35px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: bold;
+    color: #294b38;
+}
+
+.logo span {
+    color: #91aa91;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 15px;
+}
+
+.nav-button {
+    display: inline-block;
+    text-decoration: none;
+    color: #294b38;
+    font-size: 14px;
+    font-weight: bold;
+    padding: 11px 22px;
+    border: 1px solid #91aa91;
+    border-radius: 8px;
+    transition: 0.3s ease;
+}
+
+.nav-button:hover,
+.nav-button.active {
+    background-color: #294b38;
+    color: #ffffff;
+}
+
+
+/* MAIN LAYOUT */
+
+main {
+    width: 100%;
+}
+
+.hero {
+    max-width: 1200px;
+    min-height: 75vh;
+    margin: 0 auto;
+    padding: 50px 35px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 65px;
+}
+
+
+/* LEFT SIDE */
+
+.left-side {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.small-title {
+    color: #78977d;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 18px;
+}
+
+.intro h1 {
+    color: #294b38;
+    font-size: clamp(36px, 4vw, 50px);
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.description {
+    color: #777f78;
+    font-size: 16px;
+    line-height: 1.8;
+    max-width: 460px;
+}
+
+
+/* INFORMATION BOXES */
+
+.highlights {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.highlight {
+    background-color: #e9ede5;
+    padding: 17px 20px;
+    border-radius: 10px;
+    border-left: 4px solid #91aa91;
+    transition: transform 0.3s ease;
+}
+
+.highlight:hover {
+    transform: translateX(5px);
+}
+
+.highlight h3 {
+    color: #294b38;
+    font-size: 16px;
+    margin-bottom: 6px;
+}
+
+.highlight p {
+    color: #777f78;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+
+/* RIGHT SIDE - IMAGE */
+
+.right-side {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.right-side img {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    display: block;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+
+/* PROJECTS SECTION */
+
+.projects-section {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 70px 35px;
+    text-align: center;
+    scroll-margin-top: 30px;
+}
+
+.projects-section h2 {
+    color: #294b38;
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.projects-section p {
+    color: #777f78;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+
+/* FOOTER */
+
+footer {
+    width: 100%;
+    padding: 25px;
+    text-align: center;
+    background-color: #e9ede5;
+    color: #777f78;
+    font-size: 13px;
+}
+
+
+/* MOBILE DESIGN */
+
+@media (max-width: 750px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 25px;
+        padding: 25px 15px;
+    }
+
+    .logo {
+        font-size: 25px;
+    }
+
+    .nav-links {
+        gap: 10px;
+    }
+
+    .nav-button {
+        padding: 10px 15px;
+        font-size: 12px;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        gap: 35px;
+        padding: 35px 25px;
+    }
+
+    .left-side {
+        gap: 25px;
+    }
+
+    .intro {
+        text-align: center;
+    }
+
+    .description {
+        margin: 0 auto;
+    }
+
+    .right-side img {
+        max-width: 380px;
+    }
+
+    .projects-section {
+        padding: 50px 25px;
+    }
+
+}
+
+/* PORTFOLIO SECTION */
+
+.portfolio-section {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 70px 35px;
+    text-align: center;
+}
+
+.portfolio-section h2 {
+    color: #294b38;
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.portfolio-section p {
+    color: #777f78;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
