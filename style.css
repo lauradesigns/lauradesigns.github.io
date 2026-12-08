@@ -1,7 +1,7 @@
 
-/* =================================
+/* =========================
    GENERAL SETTINGS
-================================= */
+========================= */
 
 * {
     margin: 0;
@@ -9,371 +9,405 @@
     box-sizing: border-box;
 }
 
-html {
-    scroll-behavior: smooth;
-}
-
 body {
-    font-family: Arial, sans-serif;
-    background-color: #F8F7F1;
-    color: #292D2A;
+    font-family: 'Segoe UI', sans-serif;
+    background: #fff8f1;
+    color: #000000;
     min-height: 100vh;
-    display: flex;
-    flex-direction: column;
 }
 
 
-/* =================================
-   HEADER AND NAVIGATION
-================================= */
+/* =========================
+   NAVIGATION
+========================= */
 
 header {
-    width: 100%;
-}
-
-.navbar {
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 25px 35px;
-
     display: flex;
     justify-content: space-between;
     align-items: center;
+    padding: 25px 8%;
 }
 
 .logo {
-    font-size: 27px;
-    font-weight: bold;
-    color: #292D2A;
-}
-
-.nav-links {
-    display: flex;
-    align-items: center;
-    list-style: none;
-    gap: 12px;
-}
-
-
-/* =================================
-   NAVIGATION BUTTONS
-================================= */
-
-.nav-button {
-    display: inline-block;
+    font-size: 25px;
+    font-weight: 700;
+    color: #000000;
     text-decoration: none;
-
-    color: #292D2A;
-    font-size: 14px;
-    font-weight: bold;
-
-    padding: 11px 20px;
-
-    background-color: #FDFCF8;
-    border: 2px solid #87947A;
-    border-radius: 8px;
-
-    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
-
-    transition: all 0.25s ease;
 }
 
-/* HOME */
-
-.home-button:hover,
-.home-button.active {
-    border-color: #687B5C;
-    background-color: #F0F2EB;
+.logo span {
+    color: #e5a77e;
 }
 
-/* PROJECTS */
-
-.projects-button {
-    border-color: rgba(146, 82, 25, 0.677);
-}
-
-.projects-button:hover,
-.projects-button.active {
-    border-color: #85834F;
-    background-color: #F3F2E9;
-}
-
-/* PORTFOLIO */
-
-.portfolio-button {
-    border-color: rgb(156, 103, 139);
-
-}
-
-.portfolio-button:hover,
-.portfolio-button.active {
-    border-color: rgb(255, 255, 195);
-    background-color: white;
-
-}
-
-/* CONTACT */
-
-.contact-button {
-    background-color: #f3f9efa1;
-    border-color: #36803f;
-}
-
-.contact-button:hover {
-    border-color: #71866B;
-    background-color: #f9faf600;
-}
-
-/* GENERAL HOVER */
-
-.nav-button:hover {
-    box-shadow: 0 3px 7px rgba(0, 0, 0, 0.13);
-    transform: translateY(-2px);
-}
-
-/* ACCESSIBILITY */
-
-.nav-button:focus-visible {
-    outline: 3px solid #292D2A;
-    outline-offset: 3px;
-}
-
-
-/* =================================
-   MAIN LAYOUT
-================================= */
-
-main {
-    flex: 1;
-    width: 100%;
-}
-
-.hero {
-    max-width: 1200px;
-    min-height: 75vh;
-
-    margin: 0 auto;
-    padding: 50px 35px;
-
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    align-items: center;
-    gap: 65px;
-}
-
-
-/* =================================
-   LEFT SIDE
-================================= */
-
-.left-side {
+nav {
     display: flex;
-    flex-direction: column;
     gap: 30px;
 }
 
-.small-title {
-    color: #454A45;
-    font-size: 13px;
-    font-weight: bold;
-    letter-spacing: 3px;
-    margin-bottom: 18px;
+nav a {
+    text-decoration: none;
+    color: #000000;
+    font-weight: 600;
+    transition: 0.3s;
 }
 
-.intro h1 {
-    color: #292D2A;
-    font-size: clamp(36px, 4vw, 50px);
-    line-height: 1.2;
-    margin-bottom: 20px;
+nav a:hover {
+    color: #dc936b;
 }
 
-.description {
-    color: #454A45;
+
+/* =========================
+   INTRODUCTION
+========================= */
+
+.hero {
+    text-align: center;
+    padding: 35px 20px 20px;
+}
+
+.eyebrow {
+    letter-spacing: 4px;
+    font-size: 11px;
+    font-weight: 700;
+    color: #000000;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: clamp(32px, 5vw, 48px);
+    margin-bottom: 12px;
+    color: #000000;
+}
+
+.subtitle {
+    color: #000000;
     font-size: 16px;
-    line-height: 1.8;
-    max-width: 460px;
 }
 
 
-/* =================================
-   INFORMATION BOXES
-================================= */
+/* =========================
+   BUBBLE AREA
+========================= */
 
-.highlights {
+.bubble-stage {
+    position: relative;
+    width: 100%;
+    max-width: 1100px;
+    height: 700px;
+    margin: 20px auto 0;
+}
+
+
+/* =========================
+   BIG CENTRAL BUBBLE
+   KEEPING ORIGINAL COLOUR
+========================= */
+
+.main-bubble {
+    position: absolute;
+
+    width: 370px;
+    height: 370px;
+
+    border-radius: 50%;
+
+    background: linear-gradient(
+        145deg,
+        #f4c7a7b4,
+        #eaaf90a9
+    );
+
+    top: 50%;
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 45px;
+
+    box-shadow:
+        12px 18px 40px rgba(160, 100, 60, 0.18),
+        inset -8px -10px 20px rgba(120, 70, 40, 0.08);
+
+    z-index: 2;
+}
+
+
+/* BIG BUBBLE WRITING */
+
+.main-content {
+    color: #000000;
+    max-width: 280px;
+}
+
+.small-heading {
+    font-size: 11px;
+    letter-spacing: 4px;
+    color: #000000;
+}
+
+.main-content h2 {
+    font-size: 36px;
+    margin: 12px 0;
+    color: #000000;
+}
+
+.main-content p {
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 10px;
+    color: #000000;
+}
+
+.star {
+    display: block;
+    font-size: 24px;
+    margin-top: 8px;
+    color: #000000;
+}
+
+
+/* =========================
+   SMALL PROJECT BUBBLES
+========================= */
+
+.project-bubble {
+    position: absolute;
+
+    width: 155px;
+    height: 155px;
+
+    border-radius: 50%;
+    border: none;
+
     display: flex;
     flex-direction: column;
-    gap: 12px;
-}
+    justify-content: center;
+    align-items: center;
 
-.highlight {
-    background-color: #F1F1EA;
+    gap: 8px;
 
-    padding: 17px 20px;
+    text-decoration: none;
 
-    border-radius: 10px;
-    border-left: 4px solid #87947A;
+    color: #000000;
 
-    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.04);
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    box-shadow:
+        8px 12px 25px rgba(160, 100, 60, 0.12);
 
     transition: transform 0.3s ease,
                 box-shadow 0.3s ease;
-}
 
-.highlight:hover {
-    transform: translateX(5px);
+    z-index: 3;
 
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
-}
-
-.highlight h3 {
-    color: #292D2A;
-    font-size: 16px;
-    margin-bottom: 6px;
-}
-
-.highlight p {
-    color: #454A45;
-    font-size: 14px;
-    line-height: 1.6;
+    animation: floating 5s ease-in-out infinite;
 }
 
 
-/* =================================
-   RIGHT SIDE - IMAGE
-================================= */
+/* SAME COLOUR FOR ALL SMALL BUBBLES */
 
-.right-side {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
-
-.right-side img {
-    width: 100%;
-    max-width: 500px;
-    height: auto;
-
-    display: block;
-
-    border-radius: 10px;
-    object-fit: contain;
+.bubble-one,
+.bubble-two,
+.bubble-three,
+.bubble-four,
+.bubble-five,
+.bubble-six {
+    background: #f6d9c3c0;
 }
 
 
-/* =================================
+/* BUBBLE HOVER EFFECT */
+
+.project-bubble:hover {
+    transform: scale(1.1);
+
+    box-shadow:
+        12px 18px 30px rgba(160, 100, 60, 0.22);
+}
+
+
+/* BUBBLE ICONS AND TEXT */
+
+.bubble-icon {
+    font-size: 29px;
+}
+
+.project-bubble span:not(.bubble-icon) {
+    color: #000000;
+}
+
+.project-bubble small {
+    font-size: 11px;
+    font-weight: 500;
+    color: #000000;
+}
+
+
+/* =========================
+   BUBBLE POSITIONS
+========================= */
+
+.bubble-one {
+    top: 5px;
+    left: 8%;
+    animation-delay: 0s;
+}
+
+.bubble-two {
+    top: 5px;
+    right: 8%;
+    animation-delay: 1s;
+}
+
+.bubble-three {
+    top: 50%;
+    right: 0;
+    transform: translateY(-50%);
+    animation-delay: 2s;
+}
+
+.bubble-four {
+    bottom: 5px;
+    right: 8%;
+    animation-delay: 1.5s;
+}
+
+.bubble-five {
+    bottom: 5px;
+    left: 8%;
+    animation-delay: 2.5s;
+}
+
+.bubble-six {
+    top: 270px;
+    left: 2%;
+    animation-delay: 3s;
+}
+
+/* =========================
+   FLOATING ANIMATION
+========================= */
+
+@keyframes floating {
+
+    0%, 100% {
+        translate: 0 0;
+    }
+
+    50% {
+        translate: 0 -12px;
+    }
+
+}
+
+
+/* =========================
+   COMING SOON MESSAGE
+========================= */
+
+.message {
+    min-height: 25px;
+    margin: 0 auto 20px;
+    color: #000000;
+    font-weight: 600;
+}
+
+
+/* =========================
    FOOTER
-================================= */
+========================= */
 
 footer {
-    width: 100%;
-    padding: 25px;
-
     text-align: center;
-
-    background-color: #F0F0E9;
-    color: #454A45;
-
+    padding: 25px;
+    color: #000000;
     font-size: 13px;
 }
 
-footer p + p {
-    margin-top: 8px;
-}
 
-footer a {
-    color: #454A45;
-    text-decoration: underline;
-    text-underline-offset: 3px;
-}
+/* =========================
+   MOBILE RESPONSIVE
+========================= */
 
+@media (max-width: 700px) {
 
-/* =================================
-   MOBILE DESIGN
-================================= */
-
-@media (max-width: 750px) {
-
-    .navbar {
+    header {
         flex-direction: column;
-        gap: 22px;
-        padding: 25px 15px;
+        gap: 20px;
     }
 
-    .logo {
-        font-size: 25px;
-    }
-
-    .nav-links {
-        gap: 8px;
+    nav {
+        gap: 15px;
         flex-wrap: wrap;
         justify-content: center;
     }
 
-    .nav-button {
-        padding: 10px 13px;
+    .bubble-stage {
+        height: auto;
+
+        display: grid;
+
+        grid-template-columns: repeat(2, 1fr);
+
+        gap: 20px;
+
+        padding: 30px 10px;
+    }
+
+    .main-bubble {
+        position: relative;
+
+        top: auto;
+        left: auto;
+
+        transform: none;
+
+        width: min(100%, 340px);
+        height: auto;
+        aspect-ratio: 1;
+
+        grid-column: 1 / -1;
+
+        justify-self: center;
+
+        padding: 30px;
+    }
+
+    .main-content h2 {
+        font-size: 30px;
+    }
+
+    .main-content p {
         font-size: 12px;
     }
 
-    .hero {
-        grid-template-columns: 1fr;
-        gap: 35px;
-        padding: 35px 25px;
+    .project-bubble {
+        position: relative;
+
+        top: auto;
+        left: auto;
+        right: auto;
+        bottom: auto;
+
+        transform: none;
+
+        width: min(100%, 155px);
+        height: auto;
+        aspect-ratio: 1;
+
+        justify-self: center;
     }
 
-    .left-side {
-        gap: 25px;
+    .project-bubble:hover {
+        transform: scale(1.05);
     }
 
-    .intro {
-        text-align: center;
-    }
-
-    .description {
-        margin: 0 auto;
-    }
-
-    .right-side img {
-        max-width: 380px;
-    }
-
-    footer {
-        padding: 22px 15px;
-    }
-}
-
-
-/* =================================
-   SMALL MOBILE SCREENS
-================================= */
-
-@media (max-width: 400px) {
-
-    .nav-links {
-        gap: 4px;
-    }
-
-    .nav-button {
-        padding: 9px 10px;
-        font-size: 11px;
-    }
-
-    .intro h1 {
-        font-size: 34px;
-    }
-}
-
-
-/* =================================
-   REDUCED MOTION ACCESSIBILITY
-================================= */
-
-@media (prefers-reduced-motion: reduce) {
-
-    *,
-    *::before,
-    *::after {
-        scroll-behavior: auto !important;
-        transition: none !important;
-        animation: none !important;
-    }
 }

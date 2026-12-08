@@ -1,30 +1,26 @@
 
-// Update copyright year automatically
+// CURRENT YEAR
 
-const year = document.getElementById("year");
-
-if (year) {
-    year.textContent = new Date().getFullYear();
-}
+document.getElementById("year").textContent =
+    new Date().getFullYear();
 
 
-// Navigation buttons
+// COMING SOON PROJECTS
 
-const navButtons = document.querySelectorAll(".nav-button");
+const projectButtons = document.querySelectorAll(
+    "[data-coming-soon]"
+);
 
-navButtons.forEach(button => {
+const message = document.getElementById("project-message");
 
-    button.addEventListener("click", function () {
+projectButtons.forEach(function(button) {
 
-        // Remove active class from all buttons
+    button.addEventListener("click", function() {
 
-        navButtons.forEach(item => {
-            item.classList.remove("active");
-        });
+        const projectName = button.dataset.comingSoon;
 
-        // Highlight clicked button
-
-        this.classList.add("active");
+        message.textContent =
+            projectName + " is coming soon! Stay tuned.";
 
     });
 
