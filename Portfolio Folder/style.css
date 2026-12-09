@@ -1,0 +1,456 @@
+
+/* =========================
+   GENERAL SETTINGS
+========================= */
+
+:root {
+    --primary: #9a176e;
+    --dark-purple: #50153c;
+    --light-pink: rgba(248, 241, 249, 0.07);
+    --background: rgba(251, 208, 254, 0.299);
+    
+    --white: #ffffff;
+    --text: #302832;
+    --muted: #777078;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to top, var(--light-pink), var(--background));
+    color: var(--text);
+    line-height: 1.7;
+}
+
+
+/* =========================
+   MAIN LAYOUT
+========================= */
+
+.portfolio {
+    display: grid;
+    grid-template-columns: 35% 65%;
+
+    max-width: 1400px;
+    min-height: 100vh;
+
+    margin: 0 auto;
+}
+
+
+/* =========================
+   LEFT SIDEBAR
+========================= */
+
+.sidebar {
+    background: var(--white);
+
+    padding: 45px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+
+/* NAME */
+
+.name {
+    font-size: 38px;
+    font-weight: bold;
+    color: var(--secondary);
+
+    letter-spacing: 1px;
+
+    margin-bottom: 35px;
+}
+
+
+/* =========================
+   ABOUT ME
+========================= */
+
+.about {
+    margin-top: 0;
+    scroll-margin-top: 20px;
+}
+
+.about h2,
+.skills h2,
+.contact h2 {
+    font-size: 22px;
+    margin-bottom: 15px;
+    color: var(--dark-purple);
+}
+
+.about h3 {
+    font-size: 17px;
+    color: var(--dark-purple);
+    margin-bottom: 15px;
+}
+
+.about p {
+    color: #514751;
+    font-size: 15px;
+}
+
+
+/* =========================
+   NAVIGATION
+========================= */
+
+.side-nav {
+    display: flex;
+    flex-direction: column;
+
+    gap: 10px;
+    margin-top: 25px;
+}
+
+.side-nav a {
+    color: var(--dark-purple);
+
+    font-weight: bold;
+    text-decoration: none;
+
+    transition: 0.3s ease;
+}
+
+.side-nav a:hover {
+    color: var(--primary);
+    transform: translateX(5px);
+}
+
+
+/* =========================
+   SKILLS
+========================= */
+
+.skills {
+    margin-top: 35px;
+}
+
+.skill-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.skill-list span {
+    background: var(--white);
+    color: var(--primary);
+
+    padding: 7px 14px;
+    border-radius: 20px;
+
+    font-size: 13px;
+    font-weight: bold;
+}
+
+
+/* =========================
+   CONTACT
+========================= */
+
+.contact {
+    margin-top: 35px;
+    scroll-margin-top: 20px;
+}
+
+.contact p {
+    margin-bottom: 8px;
+}
+
+.contact a {
+    color: var(--dark-purple);
+
+    font-weight: bold;
+    text-decoration: none;
+
+    overflow-wrap: anywhere;
+}
+
+.contact a:hover {
+    color: var(--primary);
+    text-decoration: underline;
+}
+
+
+/* LEFT FOOTER */
+
+.sidebar-footer {
+    margin-top: auto;
+    padding-top: 40px;
+
+    color: var(--muted);
+    font-size: 13px;
+}
+
+
+/* =========================
+   RIGHT MAIN CONTENT
+========================= */
+
+.main-content {
+    padding: 65px 45px;
+    background: var(--background);
+
+    scroll-margin-top: 20px;
+}
+
+
+/* PROJECTS HEADING */
+
+.projects-header {
+    margin-bottom: 35px;
+}
+
+.subtitle {
+    color: var(--primary);
+
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+
+    margin-bottom: 10px;
+}
+
+.projects-header h2 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.projects-header p {
+    color: var(--muted);
+}
+
+
+/* =========================
+   THREE PROJECT CARDS
+========================= */
+
+.project-list {
+    display: grid;
+
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 15px;
+}
+
+
+/* PROJECT CARD */
+
+.project-card {
+    background: var(--white);
+
+    padding: 20px 16px;
+
+    border: 1px solid #eadfe8;
+    border-radius: 14px;
+
+    min-height: 260px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    transition: 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+
+    box-shadow:
+        0 10px 25px rgba(0, 0, 0, 0.07);
+}
+
+
+/* PROJECT NUMBER */
+
+.project-number {
+    color: var(--primary);
+
+    font-size: 24px;
+    font-weight: bold;
+
+    margin-bottom: 15px;
+}
+
+
+/* PROJECT TITLES */
+
+.project-card h3 {
+    font-size: 18px;
+    line-height: 1.3;
+
+    margin-bottom: 12px;
+}
+
+
+/* PROJECT DESCRIPTIONS */
+
+.project-card p {
+    color: var(--muted);
+
+    font-size: 13px;
+    line-height: 1.6;
+
+    margin-bottom: 15px;
+}
+
+
+/* TECHNOLOGY LABELS */
+
+.technologies {
+    display: flex;
+    flex-wrap: wrap;
+
+    gap: 5px;
+    margin-bottom: 15px;
+}
+
+.technologies span {
+    background: #f5e8f1;
+    color: var(--dark-purple);
+
+    padding: 4px 8px;
+    border-radius: 15px;
+
+    font-size: 10px;
+    font-weight: bold;
+}
+
+
+/* PROJECT LINKS */
+
+.project-link {
+    color: var(--primary);
+
+    font-size: 13px;
+    font-weight: bold;
+
+    text-decoration: none;
+
+    margin-top: auto;
+}
+
+.project-link:hover {
+    color: var(--dark-purple);
+    text-decoration: underline;
+}
+
+
+/* =========================
+   RIGHT FOOTER
+========================= */
+
+.main-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 15px;
+
+    margin-top: 35px;
+    padding-top: 20px;
+
+    border-top: 1px solid #eadfe8;
+
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.main-footer a {
+    color: var(--dark-purple);
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+
+.main-footer a:hover {
+    text-decoration: underline;
+}
+
+
+/* =========================
+   TABLETS
+========================= */
+
+@media (max-width: 900px) {
+
+    .portfolio {
+        grid-template-columns: 1fr;
+    }
+
+    .sidebar {
+        padding: 35px;
+    }
+
+    .side-nav {
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .main-content {
+        padding: 45px 35px;
+    }
+
+    .sidebar-footer {
+        margin-top: 35px;
+    }
+
+    .project-list {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+
+/* =========================
+   MOBILE PHONES
+========================= */
+
+@media (max-width: 550px) {
+
+    .sidebar {
+        padding: 25px;
+    }
+
+    .main-content {
+        padding: 35px 20px;
+    }
+
+    .name {
+        font-size: 32px;
+    }
+
+    .projects-header h2 {
+        font-size: 30px;
+    }
+
+    .project-list {
+        grid-template-columns: 1fr;
+    }
+
+    .project-card {
+        min-height: 220px;
+    }
+
+    .main-footer {
+        flex-wrap: wrap;
+    }
+
+    .side-nav {
+        gap: 15px;
+    }
+
+}
