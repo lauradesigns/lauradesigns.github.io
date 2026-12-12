@@ -486,3 +486,28 @@ button[type="submit"]:active {
   cursor: pointer;
   font-family: inherit;
 }
+
+.back-button {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  z-index: 1000;
+
+  background-color: whitesmoke;
+  color:black;
+  border: 1px solid grey;
+  box-shadow: 0 3px 8px green;
+  border-radius: 25px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 10px 18px;
+  transition: 0.3s ease;
+}
+
+.buck-button:hover {
+  background-color: transparent;
+  color: black;
+  transform:translateY(-2px);
+}
+
