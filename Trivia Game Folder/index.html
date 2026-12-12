@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Christmas Special Trivia Game</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <a href="../index.html" class="back-button"> Home </a>
+
+    <main class="christmas-panel">
+
+        <div class="game-content">
+
+            <h1>🎄 Christmas Special Trivia Game 🎄</h1>
+
+            <p class="welcome">
+                Welcome to my Christmas Trivia!
+                <br>
+                Let's celebrate the most wonderful time of the year.
+                <br>
+                Test your Christmas knowledge and have some festive fun!
+            </p>
+
+            <div id="quiz">
+
+                <div class="progress">
+                    Question <span id="question-number">1</span> of 10
+                </div>
+
+                <h2 id="question">Christmas question goes here</h2>
+
+                <div id="answers" class="answers"></div>
+
+                <p id="feedback"></p>
+
+                <button id="next-button" disabled>
+                    Next Question →
+                </button>
+
+            </div>
+
+            <div id="final-message" class="hidden">
+                <h2>🎅 Merry Christmas! 🎅</h2>
+
+                <p>
+                    Thank you for playing my Christmas Trivia Game!
+                </p>
+
+                <h2>✨ Merry Christmas and Happy New Year! ✨</h2>
+
+                <p>Wishing you joy, love and happiness!</p>
+
+                <button id="restart-button">
+                    Play Again 🎄
+                </button>
+            </div>
+
+        </div>
+
+    </main>
+
+</body>
+</html>
