@@ -2,14 +2,14 @@
 // CERTIFICATE IMAGES
 
 const certificates = [
-    "../Certificates Images/Cert 1.png",
-    "../Certificates Images/Cert 2.png",
-    "../Certificates Images/Cert 3.png",
-    "../Certificates Images/Cert 4.png",
-    "../Certificates Images/Cert 5.png",
-    "../Certificates Images/Cert 6.png",
-    "../Certificates Images/Cert 7.png",
-    "../Certificates Images/Cert 8.png"
+    "./Certificates Images/Cert 1.png",
+    "./Certificates Images/Cert 2.png",
+    "./Certificates Images/Cert 3.png",
+    "./Certificates Images/Cert 4.png",
+    "./Certificates Images/Cert 5.png",
+    "./Certificates Images/Cert 6.png",
+    "./Certificates Images/Cert 7.png",
+    "./Certificates Images/Cert 8.png"
 ];
 
 
