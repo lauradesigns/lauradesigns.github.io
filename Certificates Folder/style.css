@@ -180,7 +180,6 @@ footer {
     font-size: 14px;
 }
 
-
 /* MOBILE */
 
 @media (max-width: 700px) {
@@ -190,14 +189,43 @@ footer {
     }
 
     .certificate-area {
-        width: 95%;
+        width: 96%;
+        margin: 0 auto;
+        padding: 15px 5px;
+    }
+
+    .certificate-container {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        width: 100%;
     }
 
     .certificate-screen {
-        height: 260px;
+        flex: 1;
+        min-width: 0;
+        height: auto;
+    }
+
+    .certificate-screen img {
+        display: block;
+        width: 100%;
+        height: auto;
+        max-height: 65vh;
+        object-fit: contain;
+    }
+
+    .certificate-arrow {
+        flex-shrink: 0;
     }
 
     h1 {
-        font-size: 25px;
+        font-size: 23px;
+        text-align: center;
     }
+
+}
+
+
 }
