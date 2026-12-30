@@ -17,7 +17,9 @@ body {
     font-family: Arial, sans-serif;
     background-color: #F8F7F1;
     color: #292D2A;
+
     min-height: 100vh;
+
     display: flex;
     flex-direction: column;
 }
@@ -33,6 +35,7 @@ header {
 
 .navbar {
     max-width: 1200px;
+
     margin: 0 auto;
     padding: 25px 35px;
 
@@ -50,6 +53,7 @@ header {
 .nav-links {
     display: flex;
     align-items: center;
+
     list-style: none;
     gap: 12px;
 }
@@ -57,79 +61,97 @@ header {
 
 /* =================================
    NAVIGATION BUTTONS
+   SAGE GREEN LIQUID GLASS
 ================================= */
 
 .nav-button {
     display: inline-block;
+    position: relative;
+    overflow: hidden;
+
     text-decoration: none;
 
-    color: #292D2A;
+    color: #293329;
     font-size: 14px;
     font-weight: bold;
 
     padding: 11px 20px;
 
-    background-color: #FDFCF8;
-    border: 2px solid #87947A;
+    /* Sage green glass background */
+
+    background: linear-gradient(
+        145deg,
+        rgba(255, 255, 255, 0.75),
+        rgba(153, 174, 140, 0.45),
+        rgba(132, 153, 119, 0.30)
+    );
+
+    border: 1px solid rgba(112, 135, 100, 0.65);
     border-radius: 30px;
 
-    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
+    /* Glass blur */
 
-    transition: all 0.25s ease;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+    /* Glossy shadows */
+
+    box-shadow:
+        0 4px 10px rgba(67, 85, 59, 0.12),
+        inset 0 2px 3px rgba(255, 255, 255, 0.85),
+        inset 0 -2px 3px rgba(93, 116, 81, 0.12);
+
+    transition: all 0.3s ease;
 }
 
-/* HOME */
 
-.home-button:hover,
-.home-button.active {
-    border-color: #687B5C;
-    background-color: #F0F2EB;
+/* Glossy highlight */
+
+.nav-button::before {
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 45%;
+
+    background: linear-gradient(
+        to bottom,
+        rgba(255, 255, 255, 0.45),
+        transparent
+    );
+
+    pointer-events: none;
 }
 
-/* PROJECTS */
 
-.projects-button {
-    border-color: rgba(146, 82, 25, 0.677);
+/* HOVER EFFECT */
+
+@media (hover: hover) and (pointer: fine) {
+
+    .nav-button:hover {
+
+        background: linear-gradient(
+            145deg,
+            rgba(255, 255, 255, 0.9),
+            rgba(153, 174, 140, 0.65),
+            rgba(132, 153, 119, 0.5)
+        );
+
+        border-color: #71866B;
+
+        box-shadow:
+            0 6px 15px rgba(67, 85, 59, 0.18),
+            inset 0 2px 4px rgba(255, 255, 255, 0.95);
+
+        transform: translateY(-2px);
+    }
+
 }
 
-.projects-button:hover,
-.projects-button.active {
-    border-color: #85834F;
-    background-color: #F3F2E9;
-}
-
-/* PORTFOLIO */
-
-.portfolio-button {
-    border-color: rgb(156, 103, 139);
-
-}
-
-.portfolio-button:hover,
-.portfolio-button.active {
-    border-color: rgb(255, 255, 195);
-    background-color: white;
-
-}
-
-/* CONTACT */
-
-.contact-button {
-    background-color: #f3f9efa1;
-    border-color: #36803f;
-}
-
-.contact-button:hover {
-    border-color: #71866B;
-    background-color: #f9faf600;
-}
-
-/* GENERAL HOVER */
-
-.nav-button:hover {
-    box-shadow: 0 3px 7px rgba(0, 0, 0, 0.13);
-    transform: translateY(-2px);
-}
 
 /* ACCESSIBILITY */
 
@@ -157,6 +179,7 @@ main {
 
     display: grid;
     grid-template-columns: 1fr 1fr;
+
     align-items: center;
     gap: 65px;
 }
@@ -174,67 +197,159 @@ main {
 
 .small-title {
     color: #454A45;
+
     font-size: 13px;
     font-weight: bold;
+
     letter-spacing: 3px;
     margin-bottom: 18px;
 }
 
 .intro h1 {
     color: #292D2A;
+
     font-size: clamp(36px, 4vw, 50px);
     line-height: 1.2;
+
     margin-bottom: 20px;
 }
 
 .description {
     color: #454A45;
+
     font-size: 16px;
     line-height: 1.8;
+
     max-width: 460px;
 }
 
 
 /* =================================
    INFORMATION BOXES
+   SAGE GREEN LIQUID GLASS
 ================================= */
 
 .highlights {
     display: flex;
     flex-direction: column;
+
     gap: 12px;
 }
 
 .highlight {
-    background-color: #F1F1EA;
+    position: relative;
+    overflow: hidden;
+
+    background: linear-gradient(
+        145deg,
+        rgba(255, 255, 255, 0.78),
+        rgba(153, 174, 140, 0.38),
+        rgba(132, 153, 119, 0.25)
+    );
 
     padding: 17px 20px;
 
-    border-radius: 10px;
+    border-radius: 12px;
+
+    border: 1px solid rgba(112, 135, 100, 0.55);
     border-left: 4px solid #87947A;
 
-    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.04);
+    /* Glass effect */
 
-    transition: transform 0.3s ease,
-                box-shadow 0.3s ease;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+    /* Glossy shadows */
+
+    box-shadow:
+        0 4px 10px rgba(67, 85, 59, 0.10),
+        inset 0 2px 3px rgba(255, 255, 255, 0.85),
+        inset 0 -2px 3px rgba(93, 116, 81, 0.10);
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        background 0.3s ease;
 }
 
-.highlight:hover {
-    transform: translateX(5px);
 
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+/* Glossy highlight */
+
+.highlight::before {
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 45%;
+
+    background: linear-gradient(
+        to bottom,
+        rgba(255, 255, 255, 0.4),
+        transparent
+    );
+
+    pointer-events: none;
+}
+
+
+/* Keep text above the glossy effect */
+
+.highlight h3,
+.highlight p {
+    position: relative;
+    z-index: 1;
 }
 
 .highlight h3 {
     color: #292D2A;
+
     font-size: 16px;
     margin-bottom: 6px;
 }
 
 .highlight p {
     color: #454A45;
+
     font-size: 14px;
     line-height: 1.6;
+}
+
+
+/* HOVER EFFECT ON COMPUTERS */
+
+@media (hover: hover) and (pointer: fine) {
+
+    .highlight:hover {
+
+        transform: translateX(5px);
+
+        background: linear-gradient(
+            145deg,
+            rgba(255, 255, 255, 0.9),
+            rgba(153, 174, 140, 0.55),
+            rgba(132, 153, 119, 0.4)
+        );
+
+        box-shadow:
+            0 6px 15px rgba(67, 85, 59, 0.16),
+            inset 0 2px 4px rgba(255, 255, 255, 0.95);
+    }
+
+}
+
+
+/* TOUCHSCREEN EFFECT */
+
+@media (hover: none) {
+
+    .highlight:active {
+        background: rgba(153, 174, 140, 0.5);
+    }
+
 }
 
 
@@ -244,6 +359,7 @@ main {
 
 .right-side {
     display: flex;
+
     justify-content: center;
     align-items: center;
 }
@@ -251,6 +367,7 @@ main {
 .right-side img {
     width: 100%;
     max-width: 500px;
+
     height: auto;
 
     display: block;
@@ -266,6 +383,7 @@ main {
 
 footer {
     width: 100%;
+
     padding: 25px;
 
     text-align: center;
@@ -282,6 +400,7 @@ footer p + p {
 
 footer a {
     color: #454A45;
+
     text-decoration: underline;
     text-underline-offset: 3px;
 }
@@ -295,6 +414,7 @@ footer a {
 
     .navbar {
         flex-direction: column;
+
         gap: 22px;
         padding: 25px 15px;
     }
@@ -305,8 +425,11 @@ footer a {
 
     .nav-links {
         gap: 8px;
+
         flex-wrap: wrap;
         justify-content: center;
+
+        width: 100%;
     }
 
     .nav-button {
@@ -316,6 +439,7 @@ footer a {
 
     .hero {
         grid-template-columns: 1fr;
+
         gap: 35px;
         padding: 35px 25px;
     }
@@ -332,6 +456,20 @@ footer a {
         margin: 0 auto;
     }
 
+    /* Information boxes on mobile */
+
+    .highlights {
+        width: 100%;
+        gap: 12px;
+    }
+
+    .highlight {
+        width: 100%;
+
+        padding: 16px 18px;
+        border-radius: 12px;
+    }
+
     .right-side img {
         max-width: 380px;
     }
@@ -339,6 +477,7 @@ footer a {
     footer {
         padding: 22px 15px;
     }
+
 }
 
 
@@ -349,7 +488,7 @@ footer a {
 @media (max-width: 400px) {
 
     .nav-links {
-        gap: 4px;
+        gap: 6px;
     }
 
     .nav-button {
@@ -360,6 +499,15 @@ footer a {
     .intro h1 {
         font-size: 34px;
     }
+
+    .hero {
+        padding: 30px 18px;
+    }
+
+    .highlight {
+        padding: 15px 16px;
+    }
+
 }
 
 
@@ -373,7 +521,9 @@ footer a {
     *::before,
     *::after {
         scroll-behavior: auto !important;
+
         transition: none !important;
         animation: none !important;
     }
+
 }
