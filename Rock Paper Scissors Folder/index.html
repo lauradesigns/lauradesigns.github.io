@@ -1,36 +1,162 @@
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Rock Paper Scissors</title>
+
+    <title>Rock Paper Scissors | Laura Designs</title>
+
     <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="images/jpeg" href="./images/logo.jpg">
+    <script src="script.js" defer></script>
 </head>
+
 <body>
 
-    <a href="../index.html" class="back-button"> Home </a>
+    <a href="../../index.html" class="back-button">Home</a>
 
-    <h1>Rock Paper Scissors</h1>
+    <main class="game-container">
 
-<div class ="choices">
-    <button onclick="playGame('rock')">👊</button>
-    <button onclick="playGame('paper')">✋</button>
-    <button onclick="playGame('scissors')">✌️</button>  
- </div>
+        <!-- HEADER -->
 
-<div id= "playerDisplay">PLAYER: </div>
-<div id= "computerDisplay">COMPUTER: </div>
-<div id= "resultDisplay"></div>
+        <header class="game-header">
 
-<div class = "scoreDisplay"> Player Score: 
-    <span id = "playerScoreDisplay">0</span>
-</div>
-<div class = "scoreDisplay"> Computer Score: 
-    <span id = "computerScoreDisplay">0</span>
-</div>
+            <p class="small-heading">LET'S PLAY</p>
 
-<button class = "reset-button" id = "resetButton">Reset</button>
+            <h1>Rock Paper Scissors</h1>
 
-    <script src="script.js"></script>
+            <p class="subtitle">
+                Choose your move and beat the computer!
+            </p>
+
+        </header>
+
+
+        <!-- CHOOSE YOUR WEAPON -->
+
+        <section class="game-area">
+
+            <h2>Choose your weapon</h2>
+
+            <div class="choices">
+
+                <button class="choice-button" data-choice="rock">
+
+                    <span class="choice-emoji">✊</span>
+                    <span class="choice-name">Rock</span>
+
+                </button>
+
+
+                <button class="choice-button" data-choice="paper">
+
+                    <span class="choice-emoji">✋</span>
+                    <span class="choice-name">Paper</span>
+
+                </button>
+
+
+                <button class="choice-button" data-choice="scissors">
+
+                    <span class="choice-emoji">✌️</span>
+                    <span class="choice-name">Scissors</span>
+
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- GAME RESULT -->
+
+        <section class="game-result">
+
+            <h2 id="resultDisplay" aria-live="polite">
+                Make your move!
+            </h2>
+
+            <div class="battle-display">
+
+                <div class="battle-card">
+
+                    <p>YOU</p>
+
+                    <span id="playerEmoji">😎</span>
+
+                    <small id="playerDisplay">Your choice</small>
+
+                </div>
+
+
+                <div class="versus">VS</div>
+
+
+                <div class="battle-card">
+
+                    <p>COMPUTER</p>
+
+                    <span id="computerEmoji">🤖</span>
+
+                    <small id="computerDisplay">Computer choice</small>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SCOREBOARD -->
+
+        <section class="scoreboard">
+
+            <div class="score-cards">
+
+                <div class="score-card">
+
+                    <p>YOUR SCORE</p>
+
+                    <span id="playerScoreDisplay">0</span>
+
+                </div>
+
+
+                <div class="score-card">
+
+                    <p>COMPUTER SCORE</p>
+
+                    <span id="computerScoreDisplay">0</span>
+
+                </div>
+
+            </div>
+
+
+            <!-- RESET BUTTON -->
+
+            <button id="resetButton" class="reset-button">
+
+                ↻ Reset Game
+
+            </button>
+
+        </section>
+
+
+        <!-- FOOTER -->
+
+        <p class="game-footer">
+            Good luck and have fun!
+        </p>
+
+    </main>
+
+      <footer>
+        <p>@2026. Designed by Laura</p>
+    </footer>
+
 </body>
 </html>
