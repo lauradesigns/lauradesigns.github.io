@@ -1,11 +1,20 @@
 
-// CURRENT YEAR
+/* =================================
+   CURRENT YEAR
+================================= */
 
-document.getElementById("year").textContent =
-    new Date().getFullYear();
+const yearElement = document.getElementById("year");
+
+if (yearElement) {
+
+    yearElement.textContent = new Date().getFullYear();
+
+}
 
 
-// COMING SOON PROJECTS
+/* =================================
+   COMING SOON PROJECTS
+================================= */
 
 const projectButtons = document.querySelectorAll(
     "[data-coming-soon]"
@@ -19,8 +28,12 @@ projectButtons.forEach(function(button) {
 
         const projectName = button.dataset.comingSoon;
 
-        message.textContent =
-            projectName + " is coming soon! Stay tuned.";
+        if (message) {
+
+            message.textContent =
+                projectName + " is coming soon! Stay tuned.";
+
+        }
 
     });
 
