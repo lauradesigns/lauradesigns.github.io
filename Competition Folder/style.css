@@ -1,0 +1,757 @@
+
+/* GENERAL */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    min-height: 100svh;
+    padding: 20px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-family: Arial, Helvetica, sans-serif;
+    color: #000000;
+
+    background:
+        linear-gradient(rgba(20, 25, 18, 0.18), rgba(20, 25, 18, 0.18)),
+        url("./images/5.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+
+/* MAIN DASHBOARD */
+
+.dashboard {
+    width: 100%;
+    max-width: 1390px;
+
+    height: min(660px, calc(100svh - 40px));
+    min-height: 0;
+
+    padding: 20px 25px 12px;
+
+    display: flex;
+    flex-direction: column;
+
+    background: rgba(255, 255, 255, 0.3);
+    border: 1px solid rgba(255, 255, 255, 0.75);
+    border-radius: 25px;
+
+    backdrop-filter: blur(25px);
+    -webkit-backdrop-filter: blur(25px);
+
+    box-shadow:
+        0 15px 40px rgba(0, 0, 0, 0.16),
+        inset 0 1px 2px rgba(255, 255, 255, 0.8);
+
+    position: relative;
+    overflow: hidden;
+}
+
+.dashboard::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 8%;
+    width: 84%;
+    height: 1px;
+    background: rgba(255, 255, 255, 0.95);
+}
+
+
+/* HEADER */
+
+.dashboard-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+
+    min-height: 95px;
+    margin-bottom: 13px;
+}
+
+.header-title {
+    min-width: 0;
+}
+
+.small-heading {
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: #000000;
+    margin-bottom: 7px;
+}
+
+.header-title h1 {
+    font-size: clamp(25px, 2.5vw, 33px);
+    font-weight: 700;
+    line-height: 1.2;
+    color: #000000;
+}
+
+.header-subtitle {
+    margin-top: 8px;
+    font-size: 15px;
+    line-height: 1.5;
+    color: #000000;
+}
+
+
+/* HOME BUTTON */
+
+.home-button {
+    min-width: 90px;
+    padding: 13px 20px;
+
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+
+    color: #000000;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 700;
+
+    background: rgba(255, 255, 255, 0.45);
+    border: 1px solid rgba(255, 255, 255, 0.9);
+    border-radius: 17px;
+
+    box-shadow:
+        0 5px 15px rgba(0, 0, 0, 0.09),
+        inset 0 1px 2px rgba(255, 255, 255, 0.9);
+
+    transition: 0.25s ease;
+}
+
+.home-button:hover {
+    background: rgba(255, 255, 255, 0.8);
+    transform: translateY(-2px);
+}
+
+
+/* MAIN CONTENT */
+
+.challenge-dashboard {
+    flex: 1;
+    min-height: 0;
+
+    display: grid;
+    grid-template-columns: 295px minmax(0, 1fr);
+    gap: 16px;
+}
+
+
+/* MONTH SIDEBAR */
+
+.month-sidebar {
+    min-height: 0;
+    padding: 14px;
+
+    display: flex;
+    flex-direction: column;
+
+    background: rgba(255, 255, 255, 0.38);
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    border-radius: 20px;
+
+    box-shadow:
+        inset 0 1px 2px rgba(255, 255, 255, 0.85),
+        0 5px 15px rgba(0, 0, 0, 0.06);
+}
+
+.sidebar-heading {
+    margin-bottom: 13px;
+}
+
+.sidebar-heading h2 {
+    font-size: 18px;
+    color: #000000;
+}
+
+.sidebar-heading p {
+    margin-top: 5px;
+    font-size: 12px;
+    line-height: 1.4;
+    color: #000000;
+}
+
+
+/* MONTH GRID */
+
+.month-list {
+    flex: 1;
+    min-height: 0;
+
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-rows: repeat(4, minmax(0, 1fr));
+    gap: 8px;
+}
+
+.month-button {
+    min-width: 0;
+    min-height: 46px;
+    padding: 5px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 4px;
+
+    color: #000000;
+    font-size: 22px;
+    font-weight: 700;
+    text-align: center;
+
+    background: rgba(255, 255, 255, 0.42);
+    border: 1px solid rgba(255, 255, 255, 0.85);
+    border-radius: 12px;
+
+    cursor: pointer;
+    transition: 0.2s ease;
+
+    box-shadow:
+        inset 0 1px 2px rgba(255, 255, 255, 0.8),
+        0 3px 8px rgba(0, 0, 0, 0.04);
+}
+
+.month-button:hover {
+    background: rgba(255, 255, 255, 0.8);
+    transform: translateY(-2px);
+}
+
+.month-button.active {
+    background: rgba(218, 229, 204, 0.95);
+    border-color: #65794e;
+    color: #000000;
+
+    box-shadow:
+        0 4px 10px rgba(0, 0, 0, 0.08),
+        inset 0 1px 2px rgba(255, 255, 255, 0.9);
+}
+
+.month-number {
+    font-size: 22px;
+    font-weight: 800;
+    line-height: 1.1;
+    color: #000000;
+}
+
+.month-check {
+    min-height: 13px;
+    color: #000000;
+    font-size: 14px;
+    font-weight: 800;
+}
+
+
+/* CHALLENGE PANEL */
+
+.challenge-content {
+    min-width: 0;
+    min-height: 0;
+    padding: 17px;
+
+    display: flex;
+    flex-direction: column;
+
+    background: rgba(255, 255, 255, 0.38);
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    border-radius: 20px;
+
+    box-shadow:
+        inset 0 1px 2px rgba(255, 255, 255, 0.85),
+        0 5px 15px rgba(0, 0, 0, 0.06);
+}
+
+
+/* PROGRESS LINE */
+
+.challenge-top {
+    display: grid;
+    grid-template-columns: auto minmax(70px, 1fr) auto;
+    align-items: center;
+    gap: 15px;
+
+    margin-bottom: 13px;
+}
+
+#challengeCounter {
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    color: #000000;
+    white-space: nowrap;
+}
+
+.progress-area {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    min-width: 0;
+}
+
+.progress-track {
+    flex: 1;
+    height: 9px;
+
+    background: rgba(60, 70, 48, 0.18);
+    border: 1px solid rgba(0, 0, 0, 0.08);
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.progress-bar {
+    width: 0%;
+    height: 100%;
+
+    background: linear-gradient(90deg, #788d62, #a5b98b);
+    border-radius: 20px;
+
+    transition: width 0.4s ease;
+}
+
+#progressPercentage {
+    font-size: 12px;
+    font-weight: 700;
+    color: #000000;
+    white-space: nowrap;
+}
+
+
+/* STATUS */
+
+.status-badge {
+    padding: 8px 14px;
+
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+    color: #000000;
+
+    background: rgba(213, 229, 197, 0.9);
+    border: 1px solid rgba(117, 144, 94, 0.55);
+    white-space: nowrap;
+}
+
+.status-badge.completed {
+    background: rgba(194, 225, 190, 0.95);
+    border-color: #8eae87;
+}
+
+.status-badge.coming-soon {
+    background: rgba(232, 231, 215, 0.95);
+    border-color: rgba(160, 158, 132, 0.65);
+}
+
+
+/* CHALLENGE CARD */
+
+.challenge-card {
+    flex: 1;
+    min-height: 0;
+    padding: 28px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(255, 255, 255, 0.75),
+            rgba(255, 255, 255, 0.4)
+        );
+
+    border: 1px solid rgba(255, 255, 255, 0.9);
+    border-radius: 17px;
+
+    box-shadow:
+        0 8px 20px rgba(0, 0, 0, 0.07),
+        inset 0 1px 2px rgba(255, 255, 255, 0.95);
+
+    position: relative;
+    overflow: hidden;
+}
+
+.challenge-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 10%;
+    width: 80%;
+    height: 1px;
+    background: rgba(255, 255, 255, 0.95);
+}
+
+.challenge-card h2 {
+    max-width: 900px;
+    font-size: clamp(26px, 2.6vw, 36px);
+    line-height: 1.3;
+    font-weight: 700;
+    color: #000000;
+    margin-bottom: 17px;
+    overflow-wrap: break-word;
+}
+
+/* SHECODES HIGHLIGHT */
+
+.shecodes-text {
+    color: #A83268;
+    font-weight: 700;
+}
+
+.challenge-description {
+    max-width: 650px;
+    font-size: 17px;
+    line-height: 1.7;
+    color: #000000;
+}
+
+.challenge-detail {
+    max-width: 650px;
+    margin-top: 13px;
+
+    font-size: 15px;
+    line-height: 1.7;
+    color: #000000;
+}
+
+
+/* PROJECT BUTTON */
+
+.project-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    margin-top: 23px;
+    padding: 13px 23px;
+
+    color: #000000;
+    background: rgba(218, 229, 204, 0.95);
+
+    border: 1px solid #82936c;
+    border-radius: 30px;
+
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
+
+    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.1);
+    transition: 0.25s ease;
+}
+
+.project-button:hover:not(.disabled) {
+    background: #c8d9b6;
+    transform: translateY(-2px);
+}
+
+.project-button.disabled {
+    color: #000000;
+    background: rgba(225, 225, 215, 0.9);
+    border-color: rgba(0, 0, 0, 0.2);
+    cursor: default;
+    pointer-events: none;
+    box-shadow: none;
+}
+
+
+/* FOOTER */
+
+.dashboard-footer {
+    min-height: 29px;
+
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+
+    font-size: 12px;
+    color: #000000;
+}
+
+
+/* SHORTER LAPTOP SCREENS */
+
+@media (max-height: 760px) and (min-width: 901px) {
+
+    body {
+        padding-top: 12px;
+        padding-bottom: 12px;
+    }
+
+    .dashboard {
+        height: calc(100svh - 24px);
+        padding: 13px 22px 9px;
+    }
+
+    .dashboard-header {
+        min-height: 82px;
+        margin-bottom: 9px;
+    }
+
+    .month-sidebar,
+    .challenge-content {
+        padding: 12px;
+    }
+
+    .sidebar-heading {
+        margin-bottom: 10px;
+    }
+
+    .month-list {
+        gap: 7px;
+    }
+
+    .month-button {
+        min-height: 40px;
+    }
+
+    .challenge-card {
+        padding: 22px;
+    }
+
+    .challenge-card h2 {
+        font-size: clamp(25px, 2.4vw, 33px);
+    }
+
+    .dashboard-footer {
+        min-height: 24px;
+    }
+}
+
+
+/* TABLET */
+
+@media (max-width: 900px) {
+
+    body {
+        align-items: flex-start;
+        background-attachment: scroll;
+    }
+
+    .dashboard {
+        height: auto;
+        min-height: 0;
+        max-width: 760px;
+    }
+
+    .dashboard-header {
+        min-height: 85px;
+    }
+
+    .challenge-dashboard {
+        grid-template-columns: 1fr;
+    }
+
+    .month-sidebar {
+        min-height: 215px;
+    }
+
+    .month-list {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        grid-template-rows: repeat(3, minmax(50px, 1fr));
+    }
+
+    .challenge-content {
+        min-height: 400px;
+    }
+
+    .challenge-card {
+        min-height: 300px;
+    }
+}
+
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 10px;
+    }
+
+    .dashboard {
+        height: auto;
+        padding: 14px;
+        border-radius: 20px;
+    }
+
+    .dashboard-header {
+        min-height: 0;
+        margin-bottom: 15px;
+        gap: 12px;
+    }
+
+    .small-heading {
+        font-size: 13px;
+    }
+
+    .header-title h1 {
+        font-size: 25px;
+    }
+
+    .header-subtitle {
+        font-size: 14px;
+    }
+
+    .home-button {
+        min-width: 80px;
+        padding: 11px 16px;
+    }
+
+    .month-sidebar {
+        min-height: 0;
+        padding: 13px;
+    }
+
+    .sidebar-heading h2 {
+        font-size: 18px;
+    }
+
+    .month-list {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        grid-template-rows: repeat(4, minmax(55px, 1fr));
+        gap: 8px;
+    }
+
+    .month-button {
+        min-height: 55px;
+        font-size: 22px;
+    }
+
+    .month-number {
+        font-size: 22px;
+    }
+
+    .challenge-content {
+        min-height: 370px;
+        padding: 12px;
+    }
+
+    .challenge-top {
+        grid-template-columns: auto minmax(45px, 1fr);
+        gap: 9px;
+    }
+
+    .status-badge {
+        grid-column: 1 / -1;
+        justify-self: start;
+    }
+
+    .challenge-card {
+        min-height: 280px;
+        padding: 19px;
+    }
+
+    .challenge-card h2 {
+        font-size: 26px;
+        line-height: 1.3;
+        margin-bottom: 14px;
+    }
+
+    .challenge-description {
+        font-size: 15px;
+        line-height: 1.6;
+    }
+
+    .challenge-detail {
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+    .dashboard-footer {
+        font-size: 11px;
+    }
+}
+
+
+/* VERY SMALL PHONES */
+
+@media (max-width: 380px) {
+
+    body {
+        padding: 8px;
+    }
+
+    .dashboard {
+        padding: 11px;
+    }
+
+    .dashboard-header {
+        flex-wrap: wrap;
+    }
+
+    .small-heading {
+        font-size: 12px;
+    }
+
+    .header-title h1 {
+        font-size: 22px;
+    }
+
+    .header-subtitle {
+        font-size: 13px;
+    }
+
+    .month-list {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-rows: repeat(6, minmax(50px, 1fr));
+    }
+
+    .month-button,
+    .month-number {
+        font-size: 22px;
+    }
+
+    .challenge-top {
+        grid-template-columns: 1fr;
+    }
+
+    .progress-area {
+        width: 100%;
+    }
+
+    .challenge-card {
+        padding: 16px;
+    }
+
+    .challenge-card h2 {
+        font-size: 24px;
+    }
+
+    .challenge-description {
+        font-size: 14px;
+    }
+
+    .challenge-detail {
+        font-size: 13px;
+    }
+}
+
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+    }
+}
